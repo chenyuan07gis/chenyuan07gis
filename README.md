@@ -1,27 +1,17 @@
-### Corey (`@chenyuan07gis`)
+### Corey
 
-**Independent Security Researcher** — White-box source-code auditing across **Cloud-Native Control Planes**, **AI/ML Infrastructure**, and **EVM Smart Contracts**.
+Security research and manual code review, mostly around authorization boundaries, multi-tenant isolation, and request parsing bugs in Go, Python, Java, and Solidity backends.
 
----
+#### Public Advisories & Fixes
 
-#### Focus Areas
+| Date | Project | Summary | Reference |
+| :--- | :--- | :--- | :--- |
+| 2026-12 | [TencentBlueKing/bk-bscp][bscp] | Cross-project KV configuration read via project-key precedence mismatch in feed-server, fixed in v2.5.38 | [GHSA-7vjx-v5vm-x493][bscp-ghsa], High |
+| 2026-12 | [jumpserver/jumpserver][jms] | Shared public Playbook ownership overwrite via missing object-level check on collection bulk update | [jumpserver#18412][jms-pr] |
 
-| Domain | Primary Stack | Research Focus |
-| :--- | :--- | :--- |
-| **Cloud-Native & Distributed Systems** | `Go` · `Kubernetes` | API server authentication/impersonation chains, admission & subresource authorization symmetry, Kubelet host-boundary isolation, multi-tenant GitOps controllers |
-| **AI / ML Infrastructure** | `Python` · `Rust` / `C++` | Multi-tenant model & artifact registries, distributed KV-cache / ZMQ control planes, inference deserialization & gateway RBAC boundaries |
-| **On-Chain Protocols** | `Solidity` · `Foundry` | ERC-4626 / ERC-7540 vault accounting invariants, streaming reward & fee math, cross-market liquidation & oracle state machines |
+Additional confirmed reports are added after upstream releases ship.
 
----
-
-#### Coordinated Vulnerability Disclosures (CVD)
-
-All security research is conducted strictly under **Coordinated Vulnerability Disclosure** policies. Technical details, proof-of-concept tests, and remediation notes are withheld until upstream maintainers ship patched releases and publish official advisories.
-
-* **Published Advisories & CVEs**: *Active coordinated disclosures currently under embargo with Linux Foundation AI & Data, CNCF, and enterprise OSS maintainers — public CVE/GHSA identifiers will be listed here upon upstream release.*
-
----
-
-#### Open-Source Tooling
-
-* [**`audit-preflight-kit`**](https://github.com/chenyuan07gis/audit-preflight-kit) — Lightweight zero-dependency static preflight scanner and Foundry invariant templates for catching authorization-chain asymmetries, path-canonicalization mismatches, K8s informer tombstone panics, and ERC-4626 rounding/vesting edge cases during manual code review.
+[bscp]: https://github.com/TencentBlueKing/bk-bscp
+[bscp-ghsa]: https://github.com/TencentBlueKing/bk-bscp/security/advisories/GHSA-7vjx-v5vm-x493
+[jms]: https://github.com/jumpserver/jumpserver
+[jms-pr]: https://github.com/jumpserver/jumpserver/pull/18412#issuecomment-7689073027
