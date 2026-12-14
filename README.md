@@ -1,15 +1,13 @@
 ### Corey
 
-Security research and manual code review, mostly around authorization boundaries, multi-tenant isolation, and request parsing bugs in Go, Python, Java, and Solidity backends.
+Security research and manual code review across Go, Python, Java, and Solidity services.
 
-#### Public Advisories & Fixes
+#### Public Advisories & Contributions
 
 | Date | Project | Summary | Reference |
 | :--- | :--- | :--- | :--- |
-| 2026-12 | [TencentBlueKing/bk-bscp][bscp] | Cross-project KV configuration read via project-key precedence mismatch in feed-server, fixed in v2.5.38 | [GHSA-7vjx-v5vm-x493][bscp-ghsa], High |
-| 2026-12 | [jumpserver/jumpserver][jms] | Shared public Playbook ownership overwrite via missing object-level check on collection bulk update | [jumpserver#18412][jms-pr] |
-
-Additional confirmed reports are added after upstream releases ship.
+| 2026-12 | [TencentBlueKing/bk-bscp][bscp] | Cross-project KV configuration disclosure in feed-server, fixed in v2.5.38 | [GHSA-7vjx-v5vm-x493][bscp-ghsa] |
+| 2026-12 | [jumpserver/jumpserver][jms] | Align AdHoc and Playbook update behavior | [jumpserver#18412][jms-pr] |
 
 [bscp]: https://github.com/TencentBlueKing/bk-bscp
 [bscp-ghsa]: https://github.com/TencentBlueKing/bk-bscp/security/advisories/GHSA-7vjx-v5vm-x493
